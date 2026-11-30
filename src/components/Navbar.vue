@@ -24,7 +24,7 @@
         </router-link>
 
         <!-- Desktop Nav Links -->
-        <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <nav class="hidden md:flex items-center gap-6 lg:gap-7 text-sm font-medium">
           <router-link 
             to="/" 
             class="transition-colors"
@@ -60,6 +60,16 @@
               : (isDark ? 'text-on-surface-variant hover:text-white' : 'text-[#44474a] hover:text-[#161c24]')"
           >
             Kegiatan
+          </router-link>
+          <router-link 
+            to="/rilis" 
+            class="transition-colors inline-flex items-center gap-1.5"
+            :class="$route.path.startsWith('/rilis') || $route.path.startsWith('/teaser')
+              ? (isDark ? 'text-white font-semibold' : 'text-[#161c24] font-semibold') 
+              : (isDark ? 'text-on-surface-variant hover:text-white' : 'text-[#44474a] hover:text-[#161c24]')"
+          >
+            <span class="w-1.5 h-1.5 rounded-full bg-stitch-magenta animate-pulse"></span>
+            <span>Rilis</span>
           </router-link>
           <router-link 
             to="/tentang" 
@@ -186,6 +196,17 @@
             : (isDark ? 'text-on-surface-variant hover:bg-white/5' : 'text-[#44474a] hover:bg-slate-50')"
         >
           Kegiatan
+        </router-link>
+        <router-link 
+          @click="closeMenu" 
+          to="/rilis" 
+          class="flex items-center gap-2 text-base font-medium py-2.5 px-3 rounded-lg transition-colors" 
+          :class="$route.path.startsWith('/rilis') || $route.path.startsWith('/teaser')
+            ? (isDark ? 'text-white bg-white/10 font-semibold' : 'text-[#111417] bg-slate-100 font-semibold') 
+            : (isDark ? 'text-on-surface-variant hover:bg-white/5' : 'text-[#44474a] hover:bg-slate-50')"
+        >
+          <span class="w-1.5 h-1.5 rounded-full bg-stitch-magenta animate-pulse"></span>
+          <span>Teaser &amp; Rilis</span>
         </router-link>
         <router-link 
           @click="closeMenu" 

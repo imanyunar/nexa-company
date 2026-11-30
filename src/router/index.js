@@ -6,6 +6,7 @@ import AboutView from '../views/AboutView.vue'
 import ContactView from '../views/ContactView.vue'
 import EventsView from '../views/EventsView.vue'
 import AdminEventsView from '../views/AdminEventsView.vue'
+import TeaserView from '../views/TeaserView.vue'
 
 const routes = [
   {
@@ -34,6 +35,13 @@ const routes = [
     meta: { title: 'Kalender Kegiatan — Nexa Digital Agency' }
   },
   {
+    path: '/rilis',
+    alias: '/teaser',
+    name: 'teaser',
+    component: TeaserView,
+    meta: { title: 'Teaser & Timeline Rilis — Nexa Digital Agency' }
+  },
+  {
     path: '/tentang',
     name: 'about',
     component: AboutView,
@@ -57,7 +65,10 @@ const routes = [
 const router = createRouter({
   history: createWebHistory(),
   routes,
-  scrollBehavior() {
+  scrollBehavior(to) {
+    if (to.hash) {
+      return { el: to.hash, behavior: 'smooth' }
+    }
     return { top: 0 }
   }
 })

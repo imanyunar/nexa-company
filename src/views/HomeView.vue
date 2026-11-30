@@ -168,6 +168,9 @@
       </div>
     </section>
 
+    <!-- 00 // ONGOING PROJECT SPOTLIGHT (Teaser & Timeline Rilis) -->
+    <UpcomingSpotlight />
+
     <!-- SELECTED WORKS SECTION (Studi Kasus & Karya Nyata dengan Mockup Asli) -->
     <section class="max-w-7xl mx-auto px-6 py-20 md:py-28" id="karya">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 pb-6 border-b border-outline-variant gap-4">
@@ -743,4 +746,5 @@
 
 <script setup>
 import { isDark } from '../utils/theme'
+import UpcomingSpotlight from '../components/UpcomingSpotlight.vue'
 </script>
