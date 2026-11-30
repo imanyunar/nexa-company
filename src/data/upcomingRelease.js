@@ -5,14 +5,14 @@ export const releaseOverview = {
   overallProgress: 42,
   tagline: 'Ketika ketepatan waktu, integritas penilaian, dan analitik performa bertemu dalam satu ruang uji.',
   summary:
-    'Kami sedang merakit sebuah platform evaluasi & simulasi seleksi bertekanan tinggi dari nol. Tanpa bocoran nama maupun bentuk akhirnya dulu—fokus kami sederhana: memastikan setiap detik yang berjalan, setiap keputusan yang dipilih, dan setiap angka yang muncul dapat dipertanggungjawabkan secara teknis.'
+    'Kami sedang merakit sebuah platform evaluasi & simulasi seleksi bertekanan tinggi dari nol. Tanpa bocoran nama maupun bentuk akhirnya dulu, fokus kami sederhana: memastikan setiap detik yang berjalan, setiap keputusan yang dipilih, dan setiap angka yang muncul dapat dipertanggungjawabkan secara teknis.'
 }
 
 export const trailerScenes = [
   {
     id: 'scene-1',
     index: '01',
-    cue: '00:00 — 00:06',
+    cue: '00:00 - 00:06',
     telemetry: 'CLOCK_AUTHORITY :: SERVER_LOCKED',
     accent: 'magenta',
     kicker: 'TRANSMISI 01 // WAKTU',
@@ -23,18 +23,18 @@ export const trailerScenes = [
   {
     id: 'scene-2',
     index: '02',
-    cue: '00:07 — 00:13',
+    cue: '00:07 - 00:13',
     telemetry: 'SCORING_ENGINE :: DUAL_SPECTRUM',
     accent: 'purple',
     kicker: 'TRANSMISI 02 // PENILAIAN',
     headline: 'Ada pilihan yang mutlak benar. Ada pula keputusan yang diukur dari seberapa matang nalarmu.',
     subtext:
-      'Dibangun di atas mesin kalkulasi ganda—menggabungkan ketegasan nilai absolut dan pembobotan bertingkat pada skenario pengambilan keputusan.'
+      'Dibangun di atas mesin kalkulasi ganda yang menggabungkan ketegasan nilai absolut dan pembobotan bertingkat pada skenario pengambilan keputusan.'
   },
   {
     id: 'scene-3',
     index: '03',
-    cue: '00:14 — 00:20',
+    cue: '00:14 - 00:20',
     telemetry: 'PAYLOAD_SHIELD :: ZERO_LEAK_ACTIVE',
     accent: 'cyan',
     kicker: 'TRANSMISI 03 // INTEGRITAS',
@@ -45,7 +45,7 @@ export const trailerScenes = [
   {
     id: 'scene-4',
     index: '04',
-    cue: '00:21 — 00:27',
+    cue: '00:21 - 00:27',
     telemetry: 'LIVE_TELEMETRY :: STREAM_READY',
     accent: 'amber',
     kicker: 'TRANSMISI 04 // TELEMETRI',
@@ -56,7 +56,7 @@ export const trailerScenes = [
   {
     id: 'scene-5',
     index: '05',
-    cue: '00:28 — 00:34',
+    cue: '00:28 - 00:34',
     telemetry: 'RELEASE_WINDOW :: Q1_2027',
     accent: 'emerald',
     kicker: 'TRANSMISI FINAL // SEGERA HADIR',
@@ -163,7 +163,7 @@ export const teaserPosts = [
     accent: 'magenta',
     title: 'Saat Detik Terakhir Tidak Bisa Ditawar',
     hook: 'Banyak simulasi gagal bukan karena materinya kurang sulit, tapi karena ruang ujinya tidak pernah terasa nyata.',
-    body: 'Di proyek yang sedang kami bangun saat ini, jam tidak berjalan di browser Anda—ia dikunci di server. Reload halaman? Waktu tetap akurat. Koneksi terputus di tengah jalan? Progres jawaban Anda aman dan sesi berlanjut tepat dari titik terakhir. Tidak ada celah membuka dua jendela sekaligus, dan tidak ada waktu tambahan yang bisa dimanipulasi.',
+    body: 'Di proyek yang sedang kami bangun saat ini, jam tidak berjalan di browser Anda, melainkan dikunci langsung di server. Reload halaman? Waktu tetap akurat. Koneksi terputus di tengah jalan? Progres jawaban Anda aman dan sesi berlanjut tepat dari titik terakhir. Tidak ada celah membuka dua jendela sekaligus, dan tidak ada waktu tambahan yang bisa dimanipulasi.',
     tags: ['Server-Synced Clock', 'Anti-Double Session', 'Auto-Resume'],
     socialCaption:
       'Banyak platform latihan terasa terlalu santai karena waktunya mudah diakali. Di proyek terbaru yang sedang kami rakit, setiap detik dikunci langsung oleh server. Terputus? Lanjut aman. Habis waktu? Tutup presisi. Sesuatu yang serius sedang menuju awal 2027. #NexaLab #ComingSoon'
@@ -176,11 +176,11 @@ export const teaserPosts = [
     phaseRef: 'Fase 02',
     accent: 'purple',
     title: 'Bukan Sekadar Benar atau Salah',
-    hook: 'Di dunia nyata maupun seleksi ketat, sebagian jawaban memang mutlak—tapi sebagian lainnya menguji seberapa matang cara Anda mengambil sikap.',
-    body: 'Kami merancang mesin penilaian dua lapis dalam satu alur ujian. Satu sisi menuntut ketepatan eksak tanpa kompromi. Sisi lain membaca gradasi keputusan Anda pada rentang bobot yang berbeda-beda. Lulus di satu aspek saja belum cukup—semua ambang batas harus terlampaui bersamaan.',
+    hook: 'Di dunia nyata maupun seleksi ketat, sebagian jawaban memang mutlak, tetapi sebagian lainnya menguji seberapa matang cara Anda mengambil sikap.',
+    body: 'Kami merancang mesin penilaian dua lapis dalam satu alur ujian. Satu sisi menuntut ketepatan eksak tanpa kompromi. Sisi lain membaca gradasi keputusan Anda pada rentang bobot yang berbeda-beda. Lulus di satu aspek saja belum cukup, karena semua ambang batas harus terlampaui bersamaan.',
     tags: ['Dual Scoring Logic', 'Multi-Threshold', 'Deterministic Engine'],
     socialCaption:
-      'Kadang satu skor tinggi saja tidak cukup untuk meloloskanmu—semua lini harus melewati garis aman secara bersamaan. Kami sedang menyempurnakan mesin evaluasi multi-spektrum yang menilai logika sekaligus ketepatan sikap. Tebak ini untuk arena apa? #SneakPeek #ProjectChronos'
+      'Kadang satu skor tinggi saja tidak cukup untuk meloloskanmu, karena semua lini harus melewati garis aman secara bersamaan. Kami sedang menyempurnakan mesin evaluasi multi-spektrum yang menilai logika sekaligus ketepatan sikap. Tebak ini untuk arena apa? #SneakPeek #ProjectChronos'
   },
   {
     id: 'post-03',
@@ -190,11 +190,11 @@ export const teaserPosts = [
     phaseRef: 'Fase 02',
     accent: 'cyan',
     title: 'Kunci yang Terisolasi Hingga Peluit Akhir',
-    hook: 'Mengintip network tab selama ujian? Anda hanya akan menemukan soal dan status ragu-ragu—nol bocoran skor.',
-    body: 'Integritas sebuah ruang uji dimulai dari apa yang dikirimkan ke perangkat peserta. Selama status sesi masih aktif, seluruh kunci jawaban, bobot opsi, dan pembahasan dikunci rapat di lapisan backend. Begitu tombol selesai ditekan—atau waktu server menyentuh nol—sistem langsung mengunci snapshot hasil dan membuka seluruh bedah analisisnya.',
+    hook: 'Mengintip network tab selama ujian? Anda hanya akan menemukan soal dan status ragu-ragu, dengan nol bocoran skor.',
+    body: 'Integritas sebuah ruang uji dimulai dari apa yang dikirimkan ke perangkat peserta. Selama status sesi masih aktif, seluruh kunci jawaban, bobot opsi, dan pembahasan dikunci rapat di lapisan backend. Begitu tombol selesai ditekan atau waktu server menyentuh nol, sistem langsung mengunci snapshot hasil dan membuka seluruh bedah analisisnya.',
     tags: ['Zero-Leak API', 'Atomic Snapshot', 'Flag Ragu-Ragu'],
     socialCaption:
-      'Catatan dari dapur rekayasa: selama sesi berlangsung, tidak ada satu byte pun kunci jawaban yang dikirim ke browser. Semuanya baru terbuka detik itu juga setelah sesi resmi berakhir—lengkap dengan bedah analisisnya. #BuildInPublic #ZeroSlop'
+      'Catatan dari dapur rekayasa: selama sesi berlangsung, tidak ada satu byte pun kunci jawaban yang dikirim ke browser. Semuanya baru terbuka detik itu juga setelah sesi resmi berakhir, lengkap dengan bedah analisisnya. #BuildInPublic #ZeroSlop'
   },
   {
     id: 'post-04',
@@ -219,7 +219,7 @@ export const teaserPosts = [
     accent: 'emerald',
     title: 'Final Transmission: Pintu Uji Terbatas Segera Dibuka',
     hook: 'Arsitektur sudah mengeras. Telemetri sudah aktif. Kini giliran para penguji pertama merasakan tekanannya.',
-    body: 'Menjelang peluncuran resmi di akhir Q1 2027, kami membuka kuota terbatas untuk sesi Closed Beta. Anda akan mencoba simulasi penuh dengan tekanan waktu nyata, sistem monitoring live, dan laporan diagnostik mendalam—sebelum nama dan platform resminya diperkenalkan ke publik.',
+    body: 'Menjelang peluncuran resmi di akhir Q1 2027, kami membuka kuota terbatas untuk sesi Closed Beta. Anda akan mencoba simulasi penuh dengan tekanan waktu nyata, sistem monitoring live, dan laporan diagnostik mendalam sebelum nama dan platform resminya diperkenalkan ke publik.',
     tags: ['Closed Beta', 'Stress Tested', 'Q1 2027 Launch'],
     socialCaption:
       'Hitung mundur dimulai. Sebelum pintu publik dibuka akhir Q1 2027, kami mencari gelombang penguji pertama untuk menguji ketahanan sistem evaluasi bertekanan tinggi ini. Siap masuk ruang uji lebih awal? Hubungi tim Nexa. #ClosedBeta #LaunchingSoon'

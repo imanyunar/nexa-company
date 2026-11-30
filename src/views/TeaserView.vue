@@ -34,7 +34,7 @@
               Status Produksi Saat Ini
             </div>
             <div class="text-xl font-headline font-semibold">
-              Fase 02 — Mesin Penilaian &amp; Isolasi Sesi
+              Fase 02: Mesin Penilaian &amp; Isolasi Sesi
             </div>
             <div class="text-xs font-mono text-stitch-magenta font-semibold">
               {{ releaseOverview.targetRelease }}
@@ -78,7 +78,7 @@
             </h2>
           </div>
           <p class="text-xs sm:text-sm text-on-surface-variant max-w-md">
-            Lima cuplikan prinsip rekayasa yang membentuk produk baru kami—tanpa membocorkan bentuk akhirnya sebelum waktunya.
+            Lima cuplikan prinsip rekayasa yang membentuk produk baru kami, tanpa membocorkan bentuk akhirnya sebelum waktunya.
           </p>
         </div>
 
