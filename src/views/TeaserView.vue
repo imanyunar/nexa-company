@@ -16,7 +16,7 @@
           </div>
 
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-headline font-semibold tracking-tight leading-[1.12]">
-            Sesuatu yang <span class="text-gradient-stitch">presisi</span> sedang dirakit menuju <span class="text-gradient-cyan">2027</span>.
+            Sesuatu yang <span class="text-gradient-stitch">presisi</span> sedang dirakit menuju rilis <span class="text-gradient-cyan">Desember ini</span>.
           </h1>
 
           <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
@@ -57,10 +57,10 @@
               ></div>
             </div>
             <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-on-surface-variant pt-1">
-              <span>Nov 2026 · Fondasi</span>
-              <span :class="isDark ? 'text-stitch-magenta-light font-semibold' : 'text-fuchsia-700 font-semibold'">Des 2026 · Inti Sistem</span>
-              <span>Jan 2027 · Telemetri</span>
-              <span>Feb 2027 · Beta &amp; Rilis</span>
+              <span>Awal Des · Fondasi</span>
+              <span :class="isDark ? 'text-stitch-magenta-light font-semibold' : 'text-fuchsia-700 font-semibold'">Pekan 2 · Inti Sistem</span>
+              <span>Pekan 3 · Telemetri</span>
+              <span>Akhir Des · Beta &amp; Rilis</span>
             </div>
           </div>
         </div>
@@ -213,7 +213,7 @@
             </h2>
           </div>
           <p class="text-xs sm:text-sm text-on-surface-variant max-w-md">
-            Tahapan bertahap dari penguncian fondasi server hingga pembukaan akses publik di awal 2027.
+            Sprint pengembangan padat dari penguncian fondasi server hingga pembukaan akses publik pada akhir Desember 2026.
           </p>
         </div>
 
@@ -318,7 +318,7 @@
           <div class="max-w-2xl space-y-5 relative z-10">
             <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-stitch-magenta font-semibold">
               <span class="material-symbols-outlined text-base">notifications_active</span>
-              <span>Gelombang Penguji Awal · Q1 2027</span>
+              <span>Gelombang Penguji Awal · Desember 2026</span>
             </div>
 
             <h2 class="font-headline text-2xl sm:text-4xl font-semibold tracking-tight">

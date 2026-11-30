@@ -1,8 +1,8 @@
 export const releaseOverview = {
   codename: 'PROJECT CHRONOS',
   label: 'In Development · Studio Lab',
-  targetRelease: 'Q1 2027 (Target: Februari 2027)',
-  overallProgress: 42,
+  targetRelease: 'Desember 2026 (Target: Akhir Desember)',
+  overallProgress: 45,
   tagline: 'Ketika ketepatan waktu, integritas penilaian, dan analitik performa bertemu dalam satu ruang uji.',
   summary:
     'Kami sedang merakit sebuah platform evaluasi & simulasi seleksi bertekanan tinggi dari nol. Tanpa bocoran nama maupun bentuk akhirnya dulu, fokus kami sederhana: memastikan setiap detik yang berjalan, setiap keputusan yang dipilih, dan setiap angka yang muncul dapat dipertanggungjawabkan secara teknis.'
@@ -57,19 +57,19 @@ export const trailerScenes = [
     id: 'scene-5',
     index: '05',
     cue: '00:28 - 00:34',
-    telemetry: 'RELEASE_WINDOW :: Q1_2027',
+    telemetry: 'RELEASE_WINDOW :: DESEMBER_2026',
     accent: 'emerald',
     kicker: 'TRANSMISI FINAL // SEGERA HADIR',
     headline: 'Jangan datang hanya untuk mencoba. Datanglah untuk mengukur sejauh apa kesiapanmu.',
     subtext:
-      'Sedang memasuki fase penyempurnaan mesin penilaian dan uji ketahanan beban. Uji coba tertutup dibuka sebelum peluncuran publik awal 2027.'
+      'Sedang memasuki sprint penyempurnaan mesin penilaian dan uji ketahanan beban. Uji coba tertutup dibuka sebelum peluncuran publik akhir Desember ini.'
   }
 ]
 
 export const releaseTimeline = [
   {
     phase: 'FASE 01',
-    period: 'November 2026',
+    period: '1 - 3 Desember 2026',
     status: 'done',
     statusLabel: 'Selesai',
     progress: 100,
@@ -86,7 +86,7 @@ export const releaseTimeline = [
   },
   {
     phase: 'FASE 02',
-    period: 'Desember 2026',
+    period: '4 - 10 Desember 2026',
     status: 'active',
     statusLabel: 'Sedang Berjalan',
     progress: 65,
@@ -103,7 +103,7 @@ export const releaseTimeline = [
   },
   {
     phase: 'FASE 03',
-    period: 'Januari 2027',
+    period: '11 - 17 Desember 2026',
     status: 'upcoming',
     statusLabel: 'Terjadwal',
     progress: 0,
@@ -120,7 +120,7 @@ export const releaseTimeline = [
   },
   {
     phase: 'FASE 04',
-    period: 'Awal Februari 2027',
+    period: '18 - 24 Desember 2026',
     status: 'upcoming',
     statusLabel: 'Terjadwal',
     progress: 0,
@@ -137,7 +137,7 @@ export const releaseTimeline = [
   },
   {
     phase: 'FASE 05',
-    period: 'Akhir Februari 2027',
+    period: '28 - 31 Desember 2026',
     status: 'upcoming',
     statusLabel: 'Peluncuran Publik',
     progress: 0,
@@ -158,7 +158,7 @@ export const teaserPosts = [
     id: 'post-01',
     code: 'TEASER #01',
     type: 'TRAILER',
-    date: 'Minggu 1 · Desember 2026',
+    date: '1 - 3 Desember 2026',
     phaseRef: 'Fase 01 → 02',
     accent: 'magenta',
     title: 'Saat Detik Terakhir Tidak Bisa Ditawar',
@@ -166,13 +166,13 @@ export const teaserPosts = [
     body: 'Di proyek yang sedang kami bangun saat ini, jam tidak berjalan di browser Anda, melainkan dikunci langsung di server. Reload halaman? Waktu tetap akurat. Koneksi terputus di tengah jalan? Progres jawaban Anda aman dan sesi berlanjut tepat dari titik terakhir. Tidak ada celah membuka dua jendela sekaligus, dan tidak ada waktu tambahan yang bisa dimanipulasi.',
     tags: ['Server-Synced Clock', 'Anti-Double Session', 'Auto-Resume'],
     socialCaption:
-      'Banyak platform latihan terasa terlalu santai karena waktunya mudah diakali. Di proyek terbaru yang sedang kami rakit, setiap detik dikunci langsung oleh server. Terputus? Lanjut aman. Habis waktu? Tutup presisi. Sesuatu yang serius sedang menuju awal 2027. #NexaLab #ComingSoon'
+      'Banyak platform latihan terasa terlalu santai karena waktunya mudah diakali. Di proyek terbaru yang sedang kami rakit, setiap detik dikunci langsung oleh server. Terputus? Lanjut aman. Habis waktu? Tutup presisi. Sesuatu yang serius sedang menuju akhir Desember ini. #NexaLab #ComingSoon'
   },
   {
     id: 'post-02',
     code: 'TEASER #02',
     type: 'TEASER',
-    date: 'Minggu 2 · Desember 2026',
+    date: '5 - 8 Desember 2026',
     phaseRef: 'Fase 02',
     accent: 'purple',
     title: 'Bukan Sekadar Benar atau Salah',
@@ -186,7 +186,7 @@ export const teaserPosts = [
     id: 'post-03',
     code: 'TEASER #03',
     type: 'DEVLOG',
-    date: 'Minggu 4 · Desember 2026',
+    date: '10 - 13 Desember 2026',
     phaseRef: 'Fase 02',
     accent: 'cyan',
     title: 'Kunci yang Terisolasi Hingga Peluit Akhir',
@@ -200,7 +200,7 @@ export const teaserPosts = [
     id: 'post-04',
     code: 'TEASER #04',
     type: 'TEASER',
-    date: 'Minggu 2 · Januari 2027',
+    date: '15 - 19 Desember 2026',
     phaseRef: 'Fase 03',
     accent: 'amber',
     title: 'Berhenti Mengira-ngira di Mana Letak Kelemahanmu',
@@ -214,14 +214,14 @@ export const teaserPosts = [
     id: 'post-05',
     code: 'TRAILER #05',
     type: 'TRAILER',
-    date: 'Februari 2027 · Menuju Rilis',
+    date: '22 - 31 Desember 2026 · Menuju Rilis',
     phaseRef: 'Fase 04 → 05',
     accent: 'emerald',
     title: 'Final Transmission: Pintu Uji Terbatas Segera Dibuka',
     hook: 'Arsitektur sudah mengeras. Telemetri sudah aktif. Kini giliran para penguji pertama merasakan tekanannya.',
-    body: 'Menjelang peluncuran resmi di akhir Q1 2027, kami membuka kuota terbatas untuk sesi Closed Beta. Anda akan mencoba simulasi penuh dengan tekanan waktu nyata, sistem monitoring live, dan laporan diagnostik mendalam sebelum nama dan platform resminya diperkenalkan ke publik.',
-    tags: ['Closed Beta', 'Stress Tested', 'Q1 2027 Launch'],
+    body: 'Menjelang peluncuran resmi di akhir Desember 2026, kami membuka kuota terbatas untuk sesi Closed Beta. Anda akan mencoba simulasi penuh dengan tekanan waktu nyata, sistem monitoring live, dan laporan diagnostik mendalam sebelum nama dan platform resminya diperkenalkan ke publik.',
+    tags: ['Closed Beta', 'Stress Tested', 'Desember 2026 Launch'],
     socialCaption:
-      'Hitung mundur dimulai. Sebelum pintu publik dibuka akhir Q1 2027, kami mencari gelombang penguji pertama untuk menguji ketahanan sistem evaluasi bertekanan tinggi ini. Siap masuk ruang uji lebih awal? Hubungi tim Nexa. #ClosedBeta #LaunchingSoon'
+      'Hitung mundur dimulai. Sebelum pintu publik dibuka akhir Desember ini, kami mencari gelombang penguji pertama untuk menguji ketahanan sistem evaluasi bertekanan tinggi ini. Siap masuk ruang uji lebih awal? Hubungi tim Nexa. #ClosedBeta #LaunchingSoon'
   }
 ]

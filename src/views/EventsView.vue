@@ -42,6 +42,7 @@
         <!-- Actions: Download All .ICS & View Switcher -->
         <div class="flex items-center gap-2 self-end md:self-auto flex-wrap">
           <button
+            v-if="events.length > 0"
             @click="downloadAll"
             class="px-3 py-1.5 rounded-xl border text-xs font-semibold flex items-center gap-1.5 transition-all"
             :class="isDark ? 'bg-[#272a2d] border-[#484740] text-stitch-magenta-light hover:bg-[#323538]' : 'bg-white border-slate-200 text-fuchsia-700 hover:bg-slate-50 shadow-sm'"
@@ -102,9 +103,9 @@
         :class="isDark ? 'bg-[#191c1f] border-[#2a2d31]' : 'bg-white/95 border-slate-200'"
       >
         <span class="material-symbols-outlined text-4xl text-on-surface-variant">event_busy</span>
-        <h3 class="text-lg font-semibold">Belum Ada Kegiatan pada Kategori Ini</h3>
+        <h3 class="text-lg font-semibold">Belum Ada Kegiatan Terjadwal</h3>
         <p class="text-xs text-on-surface-variant max-w-md mx-auto">
-          Silakan pilih kategori kegiatan lain atau periksa kembali jadwal dalam beberapa waktu ke depan.
+          Saat ini kalender kegiatan sedang kosong. Jadwal terbaru akan ditampilkan di sini setelah dipublikasikan.
         </p>
       </div>
 
@@ -426,7 +427,6 @@
 import { ref, computed, onMounted } from 'vue'
 import { isDark } from '../utils/theme'
 import { 
-  fetchEvents, 
   getGoogleCalendarUrl, 
   downloadIcsFile,
   downloadAllEventsIcs
@@ -457,7 +457,8 @@ async function loadEvents() {
   loading.value = true
   error.value = null
   try {
-    events.value = await fetchEvents()
+    // Kalender publik dikosongkan sementara sesuai arahan studio
+    events.value = []
   } catch (err) {
     console.error('Error fetching events:', err)
     error.value = 'Gagal memuat daftar kegiatan: ' + err.message
