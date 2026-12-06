@@ -39,7 +39,7 @@ const routes = [
     alias: '/teaser',
     name: 'teaser',
     component: TeaserView,
-    meta: { title: 'Teaser & Timeline Rilis | Nexa Digital Agency' }
+    meta: { title: 'Rilis Resmi ASNGo | Nexa Digital Agency' }
   },
   {
     path: '/tentang',

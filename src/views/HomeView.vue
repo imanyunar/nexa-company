@@ -158,7 +158,8 @@
           <p class="text-xs uppercase tracking-widest text-on-surface-variant font-semibold shrink-0">
             Dipercaya oleh tim, UMKM &amp; bisnis modern
           </p>
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-8 items-center text-on-surface-variant opacity-80 font-headline font-semibold text-xs sm:text-sm tracking-wider">
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-6 sm:gap-8 items-center text-on-surface-variant opacity-80 font-headline font-semibold text-xs sm:text-sm tracking-wider">
+            <span class="hover:text-emerald-400 transition-colors">ASNGO PLATFORM</span>
             <span class="hover:text-stitch-magenta transition-colors">PIXELCRAFT LABS</span>
             <span class="hover:text-stitch-cyan transition-colors">CATATKAS SAAS</span>
             <span class="hover:text-stitch-purple transition-colors">LENTERA DIGITAL</span>
@@ -168,7 +169,7 @@
       </div>
     </section>
 
-    <!-- 00 // ONGOING PROJECT SPOTLIGHT (Teaser & Timeline Rilis) -->
+    <!-- 00 // RILIS TERBARU SPOTLIGHT (ASNGo) -->
     <UpcomingSpotlight />
 
     <!-- SELECTED WORKS SECTION (Studi Kasus & Karya Nyata dengan Mockup Asli) -->
@@ -534,7 +535,7 @@
           class="p-8 rounded-xl border flex flex-col items-start transition-all"
           :class="isDark ? 'bg-[#191c1f] border-[#2a2d31]' : 'bg-white/95 border-slate-200/90 shadow-[0_4px_20px_rgba(15,23,42,0.03)] hover:shadow-[0_12px_28px_rgba(124,58,237,0.06)] hover:border-violet-200'"
         >
-          <span class="font-headline text-4xl sm:text-5xl font-bold tracking-tight text-gradient-stitch">5+</span>
+          <span class="font-headline text-4xl sm:text-5xl font-bold tracking-tight text-gradient-stitch">6+</span>
           <span class="font-semibold text-base mt-2">Produk Sukses Rilis</span>
           <span class="text-xs text-on-surface-variant mt-1">Platform web, SaaS, &amp; aplikasi mobile</span>
         </div>

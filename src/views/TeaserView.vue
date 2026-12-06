@@ -8,20 +8,38 @@
           <div
             class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border text-xs font-semibold uppercase tracking-wider font-mono shadow-sm"
             :class="isDark
-              ? 'border-stitch-magenta/40 bg-[#191c1f] text-stitch-magenta-light'
-              : 'border-fuchsia-200/90 bg-white/95 text-slate-800 shadow-[0_2px_12px_rgba(192,38,211,0.08)]'"
+              ? 'border-emerald-500/40 bg-[#191c1f] text-emerald-300'
+              : 'border-emerald-200/90 bg-white/95 text-emerald-800 shadow-[0_2px_12px_rgba(16,185,129,0.08)]'"
           >
-            <span class="w-2 h-2 rounded-full bg-stitch-magenta animate-pulse"></span>
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
             <span>{{ releaseOverview.label }} · {{ releaseOverview.codename }}</span>
           </div>
 
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-headline font-semibold tracking-tight leading-[1.12]">
-            Sesuatu yang <span class="text-gradient-stitch">presisi</span> sedang dirakit menuju rilis <span class="text-gradient-cyan">Desember ini</span>.
+            <span class="text-gradient-stitch">ASNGo</span> resmi diluncurkan ke publik.
           </h1>
 
           <p class="text-on-surface-variant text-base sm:text-lg leading-relaxed max-w-2xl mx-auto">
             {{ releaseOverview.summary }}
           </p>
+
+          <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="https://asngo.my.id/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-stitch-primary px-6 py-3 text-xs uppercase tracking-wider font-bold group"
+            >
+              <span>Kunjungi ASNGo Live</span>
+              <span class="material-symbols-outlined text-base group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform">arrow_outward</span>
+            </a>
+            <router-link
+              to="/portofolio#asngo"
+              class="btn-stitch-secondary px-5 py-3 text-xs uppercase tracking-wider font-semibold"
+            >
+              <span>Lihat Detail Karya</span>
+            </router-link>
+          </div>
         </div>
 
         <!-- Overall Release Progress Strip -->
@@ -31,20 +49,25 @@
         >
           <div class="md:col-span-5 space-y-1">
             <div class="text-xs font-mono uppercase tracking-wider text-on-surface-variant">
-              Status Produksi Saat Ini
+              Status Rilis Saat Ini
             </div>
             <div class="text-xl font-headline font-semibold">
-              Fase 02: Mesin Penilaian &amp; Isolasi Sesi
+              Fase 05: Resmi Rilis Versi 1.0
             </div>
-            <div class="text-xs font-mono text-stitch-magenta font-semibold">
+            <a
+              href="https://asngo.my.id/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-mono text-emerald-400 font-semibold hover:underline inline-block"
+            >
               {{ releaseOverview.targetRelease }}
-            </div>
+            </a>
           </div>
 
           <div class="md:col-span-7 space-y-2.5">
             <div class="flex items-center justify-between text-xs font-mono">
               <span class="text-on-surface-variant">Progres Keseluruhan Menuju Rilis</span>
-              <span class="font-bold">{{ releaseOverview.overallProgress }}%</span>
+              <span class="font-bold text-emerald-400">{{ releaseOverview.overallProgress }}%</span>
             </div>
             <div
               class="h-2.5 w-full rounded-full overflow-hidden"
@@ -52,34 +75,61 @@
             >
               <div
                 class="h-full rounded-full transition-all duration-700"
-                style="background: linear-gradient(90deg, #C239D8 0%, #7B68EE 55%, #99D4FF 100%);"
+                style="background: linear-gradient(90deg, #10b981 0%, #C239D8 55%, #99D4FF 100%);"
                 :style="{ width: `${releaseOverview.overallProgress}%` }"
               ></div>
             </div>
             <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono text-on-surface-variant pt-1">
-              <span>Awal Des · Fondasi</span>
-              <span :class="isDark ? 'text-stitch-magenta-light font-semibold' : 'text-fuchsia-700 font-semibold'">Pekan 2 · Inti Sistem</span>
-              <span>Pekan 3 · Telemetri</span>
-              <span>Akhir Des · Beta &amp; Rilis</span>
+              <span>Fondasi Server</span>
+              <span>Mesin CAT</span>
+              <span>Telemetri</span>
+              <span class="text-emerald-400 font-semibold">Live Production (asngo.my.id)</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 2. INTERACTIVE TRAILER PLAYER -->
+      <!-- 2. PROMO VIDEO & INTERACTIVE TRAILER PLAYER -->
       <section class="space-y-6" id="trailer">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
             <span class="text-xs uppercase tracking-widest text-on-surface-variant font-mono font-semibold">
-              01 // Trailer Interaktif
+              01 // Video Promosi &amp; Trailer Rilis
             </span>
             <h2 class="mt-2 font-headline text-2xl sm:text-3xl font-semibold tracking-tight">
-              Transmisi Awal dari Dapur Studio
+              Video Peluncuran Resmi ASNGo
             </h2>
           </div>
           <p class="text-xs sm:text-sm text-on-surface-variant max-w-md">
-            Lima cuplikan prinsip rekayasa yang membentuk produk baru kami, tanpa membocorkan bentuk akhirnya sebelum waktunya.
+            Cuplikan resmi platform tryout SKD CPNS ASNGo beserta arsip transmisi pra-rilis dari dapur studio.
           </p>
+        </div>
+
+        <div
+          class="rounded-2xl overflow-hidden border"
+          :class="isDark ? 'bg-[#0b0e11] border-emerald-500/35 shadow-2xl' : 'bg-slate-900 border-slate-300 shadow-lg'"
+        >
+          <div
+            class="px-4 py-2.5 border-b flex items-center justify-between text-xs font-mono"
+            :class="isDark ? 'bg-[#111417] border-[#2a2d31] text-on-surface-variant' : 'bg-slate-100 border-slate-200 text-slate-700'"
+          >
+            <span>https://asngo.my.id/</span>
+            <span class="text-emerald-400 font-semibold">Official Launch Video</span>
+          </div>
+          <div class="aspect-video w-full bg-black">
+            <video
+              src="/assets/projects/asngo-promo.mp4"
+              class="w-full h-full object-contain bg-black"
+              controls
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+            >
+              Browser Anda tidak mendukung pemutar video HTML5.
+            </video>
+          </div>
         </div>
 
         <TeaserTrailerPlayer />
@@ -307,36 +357,36 @@
         </div>
       </section>
 
-      <!-- 5. EARLY ACCESS / CLOSED BETA CTA -->
+      <!-- 5. OFFICIAL LAUNCH CTA -->
       <section>
         <div
           class="p-8 sm:p-12 rounded-2xl border relative overflow-hidden transition-all"
           :class="isDark
-            ? 'bg-[#191c1f] border-[#2a2d31]'
-            : 'bg-gradient-to-br from-white via-[#f8f9ff] to-[#f3e8ff] border-violet-200/80 shadow-[0_12px_40px_rgba(124,58,237,0.06)]'"
+            ? 'bg-[#191c1f] border-emerald-500/35'
+            : 'bg-gradient-to-br from-white via-[#f8f9ff] to-[#ecfdf5] border-emerald-200/80 shadow-[0_12px_40px_rgba(16,185,129,0.06)]'"
         >
           <div class="max-w-2xl space-y-5 relative z-10">
-            <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-stitch-magenta font-semibold">
-              <span class="material-symbols-outlined text-base">notifications_active</span>
-              <span>Gelombang Penguji Awal · Desember 2026</span>
+            <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-emerald-400 font-semibold">
+              <span class="material-symbols-outlined text-base">rocket_launch</span>
+              <span>Resmi Diluncurkan · Desember 2026</span>
             </div>
 
             <h2 class="font-headline text-2xl sm:text-4xl font-semibold tracking-tight">
-              Ingin masuk ruang uji lebih awal sebelum pintu publik dibuka?
+              Siap mencoba simulasi CAT CPNS di ASNGo sekarang?
             </h2>
 
             <p class="text-sm sm:text-base text-on-surface-variant leading-relaxed">
-              Kami akan membuka kuota terbatas untuk sesi Closed Beta pada Fase 04. Daftarkan minat Anda untuk menerima undangan perdana dan pengumuman nama resmi saat peluncuran tiba.
+              Platform tryout SKD CPNS ASNGo telah terbuka untuk umum. Mulai simulasi 110 soal berstandar CAT BKN dengan timer server, pembahasan lengkap, dan analitik performa Anda hari ini.
             </p>
 
             <div class="pt-2 flex flex-wrap items-center gap-4">
               <a
-                href="https://wa.me/62895800286901?text=Halo%20Nexa,%20saya%20tertarik%20masuk%20daftar%20tunggu%20Closed%20Beta%20Project%20Chronos."
+                href="https://asngo.my.id/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn-stitch-primary px-6 py-3.5 text-xs uppercase tracking-wider font-bold"
               >
-                <span>Gabung Waitlist Closed Beta</span>
+                <span>Mulai Tryout di ASNGo</span>
                 <span class="material-symbols-outlined text-base">arrow_outward</span>
               </a>
 
@@ -344,7 +394,7 @@
                 to="/kontak"
                 class="btn-stitch-secondary px-6 py-3.5 text-xs uppercase tracking-wider font-medium"
               >
-                <span>Tanya Tim Studio</span>
+                <span>Konsultasi Proyek Serupa</span>
               </router-link>
             </div>
           </div>

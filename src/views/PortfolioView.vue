@@ -20,7 +20,106 @@
       </div>
 
       <div class="space-y-12 sm:space-y-16">
-        
+
+        <!-- 0. ASNGo (Latest Released Platform) -->
+        <div 
+          id="asngo" 
+          class="p-6 sm:p-10 rounded-2xl border transition-all space-y-8"
+          :class="isDark 
+            ? 'bg-[#191c1f] border-emerald-500/40 hover:border-emerald-400/70 hover:shadow-[0_0_35px_rgba(16,185,129,0.18)]' 
+            : 'bg-white/95 border-emerald-200/90 hover:border-emerald-400 shadow-[0_4px_24px_rgba(15,23,42,0.04)] hover:shadow-[0_20px_40px_rgba(16,185,129,0.1)]'"
+        >
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-outline-variant pb-4">
+            <div class="flex items-center gap-2.5 flex-wrap">
+              <span 
+                class="text-xs font-mono font-semibold uppercase tracking-wider"
+                :class="isDark ? 'text-emerald-400' : 'text-emerald-800 font-bold'"
+              >
+                EDTECH &amp; SIMULASI CAT BKN
+              </span>
+              <span
+                class="px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold uppercase border"
+                :class="isDark ? 'bg-emerald-500/15 border-emerald-500/35 text-emerald-300' : 'bg-emerald-50 border-emerald-200 text-emerald-700'"
+              >
+                Rilis Baru
+              </span>
+            </div>
+            <span class="text-xs font-mono text-on-surface-variant">VUE 3 + LARAVEL 13 + POSTGRESQL 16</span>
+          </div>
+
+          <!-- Live Video Preview Window -->
+          <div 
+            class="rounded-lg overflow-hidden border"
+            :class="isDark ? 'bg-[#0b0e11] border-emerald-500/30' : 'bg-slate-900 border-slate-300 shadow-sm'"
+          >
+            <div 
+              class="px-4 py-2.5 flex items-center justify-between border-b text-xs font-mono" 
+              :class="isDark ? 'bg-[#111417] border-outline-variant text-on-surface-variant' : 'bg-slate-100 border-slate-200 text-slate-600'"
+            >
+              <span class="truncate max-w-[160px] sm:max-w-sm">https://asngo.my.id/</span>
+              <span :class="isDark ? 'text-emerald-400 font-semibold' : 'text-emerald-800 font-semibold bg-white px-2 py-0.5 rounded border border-emerald-200'">Tryout CPNS Live</span>
+            </div>
+            <div class="relative aspect-video w-full bg-black">
+              <video 
+                src="/assets/projects/asngo-promo.mp4" 
+                class="w-full h-full object-contain bg-black"
+                controls
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+              >
+                Browser Anda tidak mendukung pemutar video HTML5.
+              </video>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-8 space-y-4">
+              <h2 class="text-2xl sm:text-3xl font-headline font-semibold">
+                ASNGo: Platform Tryout SKD CPNS Berbasis Simulasi CAT
+              </h2>
+              <p class="text-on-surface-variant text-base leading-relaxed">
+                Platform simulasi tryout SKD CPNS dengan format standar CAT BKN (110 soal TWK, TIU, TKP dalam 100 menit). Dirancang dengan timer terkunci langsung di server, proteksi isolasi kunci jawaban selama sesi aktif, papan peringkat Top 50 dengan aturan tie-breaker resmi, serta analitik kelemahan per kategori.
+              </p>
+              <div class="space-y-2.5 pt-2 text-sm font-medium">
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-emerald-400 shrink-0">check_circle</span>
+                  <span>Sinkronisasi Waktu Server: Anti-manipulasi timer, auto-expire, dan auto-resume saat koneksi terputus.</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                  <span class="material-symbols-outlined text-[18px] text-emerald-400 shrink-0">check_circle</span>
+                  <span>Analitik &amp; Panel Admin Lengkap: Builder paket acak otomatis, import bank soal .xlsx/.csv, dan monitoring SSE live.</span>
+                </div>
+              </div>
+            </div>
+
+            <div 
+              class="lg:col-span-4 p-6 rounded-xl border space-y-4"
+              :class="isDark ? 'bg-[#111417] border-[#2a2d31]' : 'bg-slate-50 border-slate-200'"
+            >
+              <div class="space-y-2 text-xs font-mono">
+                <div class="text-on-surface-variant">TIPE PRODUK:</div>
+                <div class="font-medium text-sm">Full-Stack Web Platform</div>
+                <div class="text-on-surface-variant pt-2">TEKNOLOGI:</div>
+                <div class="font-medium">Vue 3, TypeScript, Tailwind, Laravel 13, PostgreSQL 16</div>
+              </div>
+              <div class="pt-2">
+                <a 
+                  href="https://asngo.my.id/" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  class="btn-stitch-primary w-full text-center text-xs uppercase font-bold py-3 px-4 flex items-center justify-center gap-2 group transition-all"
+                >
+                  <span>Kunjungi ASNGo Live</span>
+                  <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <!-- 1. PixelCraft Studio (Featured GPU Web App) -->
         <div 
           id="pixelcraft" 

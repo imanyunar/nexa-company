@@ -119,10 +119,15 @@
             </button>
           </div>
 
-          <div class="text-[11px] font-mono text-[#9d9fa6] flex items-center gap-2">
-            <span class="material-symbols-outlined text-[15px] text-stitch-cyan">visibility_off</span>
-            <span>Identitas produk dirahasiakan hingga peluncuran resmi</span>
-          </div>
+          <a
+            href="https://asngo.my.id/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-[11px] font-mono text-emerald-300 hover:underline flex items-center gap-2"
+          >
+            <span class="material-symbols-outlined text-[15px] text-emerald-400">rocket_launch</span>
+            <span>Resmi diluncurkan di asngo.my.id</span>
+          </a>
         </div>
       </div>
     </div>

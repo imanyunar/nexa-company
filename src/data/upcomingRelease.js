@@ -1,11 +1,11 @@
 export const releaseOverview = {
-  codename: 'PROJECT CHRONOS',
-  label: 'In Development · Studio Lab',
-  targetRelease: 'Desember 2026 (Target: Akhir Desember)',
-  overallProgress: 45,
-  tagline: 'Ketika ketepatan waktu, integritas penilaian, dan analitik performa bertemu dalam satu ruang uji.',
+  codename: 'ASNGo (ex-PROJECT CHRONOS)',
+  label: 'Resmi Dirilis · Desember 2026',
+  targetRelease: 'Live di https://asngo.my.id/',
+  overallProgress: 100,
+  tagline: 'Project Chronos resmi meluncur ke publik dengan nama ASNGo: Platform Tryout SKD CPNS berbasis simulasi CAT.',
   summary:
-    'Kami sedang merakit sebuah platform evaluasi & simulasi seleksi bertekanan tinggi dari nol. Tanpa bocoran nama maupun bentuk akhirnya dulu, fokus kami sederhana: memastikan setiap detik yang berjalan, setiap keputusan yang dipilih, dan setiap angka yang muncul dapat dipertanggungjawabkan secara teknis.'
+    'Seluruh fondasi arsitektur, mesin penilaian ganda (TWK, TIU, TKP), penguncian waktu server, hingga analitik kelemahan peserta kini telah aktif sepenuhnya dan dapat diakses langsung melalui asngo.my.id.'
 }
 
 export const trailerScenes = [
@@ -86,68 +86,68 @@ export const releaseTimeline = [
   },
   {
     phase: 'FASE 02',
-    period: '4 - 10 Desember 2026',
-    status: 'active',
-    statusLabel: 'Sedang Berjalan',
-    progress: 65,
+    period: '4 - 5 Desember 2026',
+    status: 'done',
+    statusLabel: 'Selesai',
+    progress: 100,
     accent: 'magenta',
     title: 'Mesin Penilaian Multi-Spektrum & Perakitan Paket',
     summary:
-      'Membangun inti simulasi yang membedakan tantangan bernilai mutlak dengan tantangan berskala gradasi, sekaligus menyiapkan studio penyusun paket.',
+      'Menyelesaikan inti simulasi TWK, TIU, dan TKP dengan ambang batas kelulusan per subtes sekaligus studio penyusun paket tryout.',
     milestones: [
-      'Kalkulasi penilaian ganda (akurasi mutlak & spektrum bobot pilihan) secara atomik',
+      'Kalkulasi penilaian ganda (TWK/TIU +5/0 & TKP bobot 1-5) secara atomik',
       'Isolasi ketat payload sesi aktif agar kunci & pembahasan tetap steril sebelum tuntas',
-      'Perakit paket manual & generator acak otomatis berbasis komposisi standar',
-      'Pipeline impor bank materi massal (.xlsx/.csv) dengan validasi per baris'
+      'Perakit paket manual & generator acak otomatis 30 TWK + 35 TIU + 45 TKP',
+      'Pipeline impor bank soal massal (.xlsx/.csv) dengan validasi per baris'
     ]
   },
   {
     phase: 'FASE 03',
-    period: '11 - 17 Desember 2026',
-    status: 'upcoming',
-    statusLabel: 'Terjadwal',
-    progress: 0,
+    period: '5 Desember 2026',
+    status: 'done',
+    statusLabel: 'Selesai',
+    progress: 100,
     accent: 'purple',
     title: 'Diagnostik Kelemahan, Peringkat & Telemetri Live',
     summary:
-      'Mengubah angka mentah menjadi wawasan yang dapat ditindaklanjuti peserta, disertai panel pemantauan arus langsung untuk menjaga keandalan sistem.',
+      'Menyelesaikan dashboard analitik peserta, papan peringkat Top 50 standar tie-breaker BKN, dan panel pemantauan arus langsung.',
     milestones: [
       'Dashboard analitik: grafik progres lintas percobaan & radar kelemahan per kategori',
-      'Mode ulasan pasca-sesi dengan filter hasil (benar, salah, kosong, & per domain)',
-      'Papan peringkat terkurasi lengkap dengan logika pemecah seri (tie-breaker) deterministik',
+      'Mode ulasan pasca-sesi dengan filter hasil (benar, salah, kosong, & per subtes)',
+      'Papan peringkat Top 50 lengkap dengan logika pemecah seri (tie-breaker) BKN',
       'Aliran pemantauan live (SSE) untuk mendeteksi anomali & metrik lalu lintas secara instan'
     ]
   },
   {
     phase: 'FASE 04',
-    period: '18 - 24 Desember 2026',
-    status: 'upcoming',
-    statusLabel: 'Terjadwal',
-    progress: 0,
+    period: '5 - 6 Desember 2026',
+    status: 'done',
+    statusLabel: 'Selesai',
+    progress: 100,
     accent: 'cyan',
-    title: 'Uji Beban Ekstrem & Closed Beta Tertutup',
+    title: 'Uji Beban Ekstrem & Verifikasi Akhir',
     summary:
-      'Menguji seluruh sistem di bawah skenario lonjakan peserta bersamaan, sekaligus membuka pintu akses perdana untuk kelompok penguji terpilih.',
+      'Menguji seluruh sistem di bawah skenario lonjakan peserta bersamaan, audit endpoint, serta verifikasi pengalaman ruang ujian.',
     milestones: [
       'Stress test konkurensi tinggi pada endpoint penyimpanan jawaban & submit serentak',
       'Audit keamanan endpoint, rate limiting, serta verifikasi batas waktu otomatis',
-      'Pembukaan gelombang Closed Beta untuk mengumpulkan umpan balik UX & kestabilan',
+      'Pengujian menyeluruh alur peserta, admin, dan verifikasi OTP / Google OAuth',
       'Kalibrasi ambang batas kelulusan dan penyempurnaan pengalaman ruang ujian'
     ]
   },
   {
     phase: 'FASE 05',
-    period: '28 - 31 Desember 2026',
-    status: 'upcoming',
-    statusLabel: 'Peluncuran Publik',
-    progress: 0,
+    period: '6 Desember 2026',
+    status: 'done',
+    statusLabel: 'Resmi Rilis',
+    progress: 100,
     accent: 'amber',
-    title: 'Peluncuran Resmi Versi 1.0',
+    title: 'Peluncuran Resmi ASNGo Versi 1.0',
     summary:
-      'Identitas asli produk dibuka ke publik bersama seluruh paket perdana, papan peringkat terbuka, dan infrastruktur produksi penuh.',
+      'Platform resmi dirilis ke publik di https://asngo.my.id/ bersama paket tryout perdana, papan peringkat terbuka, dan infrastruktur produksi penuh.',
     milestones: [
-      'Pengungkapan nama resmi & identitas produk kepada publik',
-      'Pembukaan pendaftaran umum & akses simulasi paket perdana',
+      'Pengungkapan nama resmi ASNGo & peluncuran domain produksi asngo.my.id',
+      'Pembukaan pendaftaran peserta & akses simulasi paket tryout perdana',
       'Aktivasi pemantauan produksi 24/7 dan dukungan penuh peserta'
     ]
   }
